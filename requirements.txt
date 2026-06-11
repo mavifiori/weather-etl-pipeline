@@ -1,0 +1,8 @@
+pandas
+sqlalchemy
+psycopg2-binary
+requests
+python-dotenv
+pydantic>=2.0
+boto3
+pyarrow
